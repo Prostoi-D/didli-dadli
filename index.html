@@ -1,0 +1,40 @@
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <title>bla bla bla</title>
+</head>
+<body>
+<form action="https://saper-pro.pl/" method="post">
+  <label for="imie">Imię:</label>
+  <input type="text" id="imie" name="imie" placeholder="Jan"><br><br>
+  <label for="nazwisko">Nazwisko:</label>
+    <input type="text"  name="nazwisko" required placeholder="kowalski"><br><br>
+  <label for="email">E-mail:</label>
+  <input type="email" id="email" name="email" placeholder="jan.kowalski@gmail.com"><br><br>
+  <label for="haslo">Hasło:</label>
+  <input type="password" id="haslo" name="haslo"><br><br>
+   <label for="imie">pesel:</label>
+  <input type="text" id="imie" name="imie" placeholder="123456789" maxlength="11"><br><br>
+  <label for="wiek">Wiek:</label>
+  <input type="number" id="wiek" name="wiek" value="30" min="18" max="100"><br><br>
+  <label for="data">Data urodzenia:</label>
+  <input type="date" id="data" name="data" value="1995-05-10"><br><br>
+  <p>Płeć:</p>
+  <input type="radio" id="mezczyzna" name="plec" value="m" checked>
+  <label for="mezczyzna">Mężczyzna</label>
+  <input type="radio" id="kobieta" name="plec" value="k">
+  <label for="kobieta">Kobieta</label><br><br>
+  <input type="checkbox" id="zgoda" name="zgoda" value="tak" checked>
+  <label for="zgoda">Wyrażam zgodę na przetwarzanie danych</label><br><br>
+  <label for="miasto">Miasto:</label>
+  <select id="miasto" name="miasto"><br><br>
+    <option value="warszawa" selected>Warszawa</option>
+    <option value="krakow">Kraków</option>
+    <option value="gdansk">Gdańsk</option> 
+     
+  </select><br><br>
+       <label for="miasto">jaka ocena naszej pracy?</label> <br><br>
+    <input type="range" name="range" value="10"><br><br>
+  <input type="submit" value="Wyślij" style="border-radius: 6px">
+</form>
+</body></html>
